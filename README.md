@@ -16,3 +16,4 @@
 
 ## Автор
 Янкина Вероника Сергеевна, Веб-25-1
+https://veronica-ya.github.io/myshop/ - pages
